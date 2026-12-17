@@ -55,8 +55,8 @@
     "provenance": true
   },
   "dependencies": {
-    "effect": "4.0.0-rc.115",
-    "fflate": "^0.8.3"
+    "effect": "4.2.1",
+    "fflate": "^0.8.4"
   },
   "devDependencies": {
     "@prosewire/config": "workspace:*",
